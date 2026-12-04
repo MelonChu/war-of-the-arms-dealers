@@ -1,0 +1,10 @@
+﻿LABEL=G
+COMPILE=FAILED exit=1
+ERROR_COUNT=5
+
+--- errors ---
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\G\G.cs(58,75): error CS1061: 'Blueprint' does not contain a definition for 'Gunpowder' and no accessible extension method 'Gunpowder' accepting a first argument of type 'Blueprint' could be found (are you missing a using directive or an assembly reference?) [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\G\G.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\G\G.cs(139,37): error CS1503: Argument 1: cannot convert from 'Profiteer.Sim.Faction' to 'int' [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\G\G.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\G\G.cs(58,75): error CS1061: 'Blueprint' does not contain a definition for 'Gunpowder' and no accessible extension method 'Gunpowder' accepting a first argument of type 'Blueprint' could be found (are you missing a using directive or an assembly reference?) [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\G\G.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\G\G.cs(139,37): error CS1503: Argument 1: cannot convert from 'Profiteer.Sim.Faction' to 'int' [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\G\G.csproj]
+    2 Error(s)

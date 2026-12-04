@@ -1,0 +1,14 @@
+D:\UnityGames\WarOfTheArmsDealers\_aiTune\obj\Release\net10.0\AiTune.GeneratedMSBuildEditorConfig.editorconfig
+D:\UnityGames\WarOfTheArmsDealers\_aiTune\obj\Release\net10.0\AiTune.AssemblyInfoInputs.cache
+D:\UnityGames\WarOfTheArmsDealers\_aiTune\obj\Release\net10.0\AiTune.AssemblyInfo.cs
+D:\UnityGames\WarOfTheArmsDealers\_aiTune\obj\Release\net10.0\AiTune.csproj.CoreCompileInputs.cache
+D:\UnityGames\WarOfTheArmsDealers\_aiTune\bin\Release\net10.0\AiTune.exe
+D:\UnityGames\WarOfTheArmsDealers\_aiTune\bin\Release\net10.0\AiTune.deps.json
+D:\UnityGames\WarOfTheArmsDealers\_aiTune\bin\Release\net10.0\AiTune.runtimeconfig.json
+D:\UnityGames\WarOfTheArmsDealers\_aiTune\bin\Release\net10.0\AiTune.dll
+D:\UnityGames\WarOfTheArmsDealers\_aiTune\bin\Release\net10.0\AiTune.pdb
+D:\UnityGames\WarOfTheArmsDealers\_aiTune\obj\Release\net10.0\AiTune.dll
+D:\UnityGames\WarOfTheArmsDealers\_aiTune\obj\Release\net10.0\refint\AiTune.dll
+D:\UnityGames\WarOfTheArmsDealers\_aiTune\obj\Release\net10.0\AiTune.pdb
+D:\UnityGames\WarOfTheArmsDealers\_aiTune\obj\Release\net10.0\AiTune.genruntimeconfig.cache
+D:\UnityGames\WarOfTheArmsDealers\_aiTune\obj\Release\net10.0\ref\AiTune.dll

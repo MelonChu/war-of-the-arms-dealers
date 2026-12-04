@@ -1,0 +1,12 @@
+﻿LABEL=H
+COMPILE=FAILED exit=1
+ERROR_COUNT=7
+
+--- errors ---
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.cs(267,38): error CS0019: Operator '==' cannot be applied to operands of type 'int' and 'Phase' [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.cs(268,38): error CS0019: Operator '==' cannot be applied to operands of type 'int' and 'Phase' [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.cs(530,33): error CS1503: Argument 1: cannot convert from 'Profiteer.Sim.Faction' to 'int' [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.cs(267,38): error CS0019: Operator '==' cannot be applied to operands of type 'int' and 'Phase' [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.cs(268,38): error CS0019: Operator '==' cannot be applied to operands of type 'int' and 'Phase' [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.cs(530,33): error CS1503: Argument 1: cannot convert from 'Profiteer.Sim.Faction' to 'int' [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.csproj]
+    3 Error(s)

@@ -1,0 +1,15 @@
+﻿D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.cs(267,38): error CS0019: Operator '==' cannot be applied to operands of type 'int' and 'Phase' [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.cs(268,38): error CS0019: Operator '==' cannot be applied to operands of type 'int' and 'Phase' [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.cs(530,33): error CS1503: Argument 1: cannot convert from 'Profiteer.Sim.Faction' to 'int' [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.cs(30,24): warning CS0414: The field 'DealerAi._lastBlacklistCheck' is assigned but its value is never used [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.csproj]
+
+Build FAILED.
+
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.cs(30,24): warning CS0414: The field 'DealerAi._lastBlacklistCheck' is assigned but its value is never used [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.cs(267,38): error CS0019: Operator '==' cannot be applied to operands of type 'int' and 'Phase' [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.cs(268,38): error CS0019: Operator '==' cannot be applied to operands of type 'int' and 'Phase' [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.cs(530,33): error CS1503: Argument 1: cannot convert from 'Profiteer.Sim.Faction' to 'int' [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\H\H.csproj]
+    1 Warning(s)
+    3 Error(s)
+
+Time Elapsed 00:00:00.72

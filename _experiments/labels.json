@@ -1,0 +1,12 @@
+{
+  "A": { "model": "ChatGPT", "note": "" },
+  "B": { "model": "DeepSeek", "note": "" },
+  "C": { "model": "Gemini", "note": "" },
+  "D": { "model": "Perplexity", "note": "" },
+  "E": { "model": "Microsoft Copilot", "note": "" },
+  "F": { "model": "Kimi", "note": "agent task dropped 4x, recovered by continuation" },
+  "G": { "model": "Qwen", "note": "" },
+  "H": { "model": "Grok", "note": "" },
+  "I": { "model": "", "note": "" },
+  "J": { "model": "", "note": "" }
+}

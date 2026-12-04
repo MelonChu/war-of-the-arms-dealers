@@ -1,0 +1,4 @@
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\BADCOMPILE\obj\Release\net10.0\BADCOMPILE.GeneratedMSBuildEditorConfig.editorconfig
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\BADCOMPILE\obj\Release\net10.0\BADCOMPILE.AssemblyInfoInputs.cache
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\BADCOMPILE\obj\Release\net10.0\BADCOMPILE.AssemblyInfo.cs
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\BADCOMPILE\obj\Release\net10.0\BADCOMPILE.csproj.CoreCompileInputs.cache

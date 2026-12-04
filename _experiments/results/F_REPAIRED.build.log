@@ -1,0 +1,9 @@
+﻿D:\UnityGames\WarOfTheArmsDealers\_experiments\build\F_REPAIRED\F_REPAIRED.cs(494,33): error CS1503: Argument 1: cannot convert from 'Profiteer.Sim.Faction' to 'int' [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\F_REPAIRED\F_REPAIRED.csproj]
+
+Build FAILED.
+
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\F_REPAIRED\F_REPAIRED.cs(494,33): error CS1503: Argument 1: cannot convert from 'Profiteer.Sim.Faction' to 'int' [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\F_REPAIRED\F_REPAIRED.csproj]
+    0 Warning(s)
+    1 Error(s)
+
+Time Elapsed 00:00:00.73

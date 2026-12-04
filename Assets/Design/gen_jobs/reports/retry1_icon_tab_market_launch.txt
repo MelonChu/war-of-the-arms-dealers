@@ -1,0 +1,2 @@
+Job log: C:\Users\user\AppData\Local\Temp\image_generation-job-gtu7iy9h\worker.log
+Job PID file: C:\Users\user\AppData\Local\Temp\image_generation-job-gtu7iy9h\worker.pid

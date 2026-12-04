@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Run_BADTHROW/1.0.0": {
+        "runtime": {
+          "Run_BADTHROW.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Run_BADTHROW/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

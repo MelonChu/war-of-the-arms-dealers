@@ -1,0 +1,14 @@
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\E\bin\Release\net10.0\Run_E.exe
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\E\bin\Release\net10.0\Run_E.deps.json
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\E\bin\Release\net10.0\Run_E.runtimeconfig.json
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\E\bin\Release\net10.0\Run_E.dll
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\E\bin\Release\net10.0\Run_E.pdb
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\E\obj\Release\net10.0\E.GeneratedMSBuildEditorConfig.editorconfig
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\E\obj\Release\net10.0\E.AssemblyInfoInputs.cache
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\E\obj\Release\net10.0\E.AssemblyInfo.cs
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\E\obj\Release\net10.0\E.csproj.CoreCompileInputs.cache
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\E\obj\Release\net10.0\Run_E.dll
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\E\obj\Release\net10.0\refint\Run_E.dll
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\E\obj\Release\net10.0\Run_E.pdb
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\E\obj\Release\net10.0\E.genruntimeconfig.cache
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\E\obj\Release\net10.0\ref\Run_E.dll

@@ -1,0 +1,21 @@
+﻿D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.cs(107,21): error CS0103: The name 'DoCancelOrder' does not exist in the current context [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.cs(144,13): error CS0103: The name 'DoStartCraft' does not exist in the current context [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.cs(263,21): error CS0103: The name 'DoBuyMaterial' does not exist in the current context [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.cs(435,17): error CS0103: The name 'DoListOrder' does not exist in the current context [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.cs(597,21): error CS0103: The name 'DoSellBond' does not exist in the current context [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.cs(627,33): error CS1503: Argument 1: cannot convert from 'Profiteer.Sim.Faction' to 'int' [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.cs(670,17): error CS0103: The name 'DoBuyBond' does not exist in the current context [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.csproj]
+
+Build FAILED.
+
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.cs(107,21): error CS0103: The name 'DoCancelOrder' does not exist in the current context [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.cs(144,13): error CS0103: The name 'DoStartCraft' does not exist in the current context [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.cs(263,21): error CS0103: The name 'DoBuyMaterial' does not exist in the current context [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.cs(435,17): error CS0103: The name 'DoListOrder' does not exist in the current context [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.cs(597,21): error CS0103: The name 'DoSellBond' does not exist in the current context [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.cs(627,33): error CS1503: Argument 1: cannot convert from 'Profiteer.Sim.Faction' to 'int' [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.cs(670,17): error CS0103: The name 'DoBuyBond' does not exist in the current context [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\D\D.csproj]
+    0 Warning(s)
+    7 Error(s)
+
+Time Elapsed 00:00:00.74

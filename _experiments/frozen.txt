@@ -1,0 +1,63 @@
+# 八家 AI 挑戰賽 — 凍結記錄（題目 v1 / 評分規則 v1.1）
+
+凍結於 2026-12-02。任何一家回覆收到之後，下列任一檔案都不得修改；要改就開 v2 並八家重跑。
+
+| 項目 | 值 |
+| :--- | :--- |
+| PASTE_SHA256（題目原文，你去貼的那一段） | DFCF4B8C34A1286776FF9B3DFCB31379EA143E10978D6DFC6D7E8774BD207BC4 |
+| PASTE 大小 | 154 行 / 6955 字元 / 11079 bytes |
+| PROMPT_SHA256（prompt_v1.md 整檔） | 3C507B0DD6479B351A599C23BDFBFEDC1A3AA10BC7CF2A4D2EAFF546CE03252C |
+| CONTRACT_SHA256（contract/AiDealer.cs） | 17CADD8701E52ED14EF1767E42A19E0E270E41B731D6B935C039F8D850859897 |
+| RUBRIC_SHA256（rubric_v1.md 整檔，v1.1） | B593C2646454F274236BF5837CE16C23E286D955D8F1130E0F0FDED73F5D6739 |
+
+簽名驗證：dotnet build _experiments\build\_probe\Probe.csproj → Build succeeded, 0 Error
+（ProbeAi.cs 把題目 API 表的每一個成員都呼叫一次，證明八家收到的簽名不是猜的）
+
+---
+
+## 2026-12-03 跑分前補記（不影響題目與 rubric）
+
+### 跑道 v1.2：補了兩個量測欄位，八家全部重跑
+
+rubric §5 的決策點 1 需要「買料次數」與「僵直時間佔比」，原本的跑道量不到，
+所以 `runner/Runner.cs` 補了 `buys`（靠 `p.Materials[]` 遞增偵測）與 `s1_inertWorst`，
+其他邏輯一行沒動。**補完之後把 results/ 清空、八家全部重跑**，所以八家用的是同一版跑道。
+
+| 項目 | SHA256 |
+| :--- | :--- |
+| RUNNER_SHA256（v1.2） | 97743EE1A2776CF28F4F720391A4D12FAD243349EA7049229654B36224B71AAD |
+| STDBOT_SHA256（標準 Bot，未改動） | C6E560F1A832394B56729ACE7512F1ABB4132BA57ED7B75795634CE733D1B86B |
+
+題目與契約的雜湊重算後與上方凍結值一致（PROMPT 3C507B0D…、RUBRIC B593C264…、CONTRACT 17CADD87…）。
+
+### 提交原檔雜湊（我沒有改過任何一份）
+
+| 代號 | bytes | SHA256 |
+| :--- | ---: | :--- |
+| A | 21960 | 4685F3BCD546F42020978DE0CBD16DB74298C18FC34159242C6EF15B34C27251 |
+| B | 15533 | BBCE07D30D79C241219B143DA834C3A95F097F49FCB7CF0BAC1EB5E6BB8FAA41 |
+| C | 64354 | C3F9C73D43FD71C84DFE5C5FF43A20133498183BF34F57D30F7B88C821547893 |
+| D | 19167 | 2A08EF8CB49E60A4F1C6A2E15FB20D0F905E164B5B38E7504B528B9ADCDEBCF4 |
+| E | 12169 | C92B118A0089FB10D60F49F778E03096DE002B864E5B2E961957573E7C805FAF |
+| F | 19794 | C789D9E640BE600C1C54AB38F24912232BE60FBD16041B378DB1DEFBFF4A0FBB |
+| G | 5258 | 675B3F78A391B94E901CD218EBD13F1E7F75C3BD673D8BA2A2DBB51C0D7DA25F |
+| H | 29799 | 94EC963A2EB9AA01CCB521E733753F52DDFC87BE735A2203534535051C25A089 |
+
+### ⚠️ 記錄缺陷：PASTE_SHA256 那一行我重現不出來
+
+頂部那張表的 `PASTE_SHA256 = DFCF4B8C…`（154 行 / 6,955 字元 / 11,079 bytes）
+**我現在用 6 種切法（CRLF/LF、含不含 START/END 標記、尾端換行、每行 trimEnd）都算不出同一個值**，
+目前的 PASTE 區塊是 154 行 / 11,076 字元 / 18,170 bytes。
+
+判定：這是**當時記錄方式沒留下來**（我沒有把產生那個值的那一行指令寫進檔案），不是題目被改動。
+證據是 `prompt_v1.md` **整檔** SHA256 = `3C507B0D…` 與凍結值逐位相同 → 檔案自凍結以來沒被動過，
+所以 PASTE 區塊的內容必然也沒變。
+
+公平性不靠這個雜湊：靠的是「你把同一段文字一次貼給八家」（rubric §2 第 1 條）。
+教訓：以後凍結任何東西，**產生雜湊的那一行指令本身**要一起寫進檔案，否則事後無法複驗。
+
+### 診斷副本（不參賽）
+
+`build/_repaired/F_repaired.cs` = `submissions/F.cs` 加上一個結尾 `}`，用來證明 F 的失敗是
+「貼上截尾 ＋ 一個真錯」而不是策略爛。它不進名次、`submissions/F.cs` 原件未被修改。
+

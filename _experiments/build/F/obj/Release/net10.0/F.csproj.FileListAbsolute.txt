@@ -1,0 +1,4 @@
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\F\obj\Release\net10.0\F.GeneratedMSBuildEditorConfig.editorconfig
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\F\obj\Release\net10.0\F.AssemblyInfoInputs.cache
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\F\obj\Release\net10.0\F.AssemblyInfo.cs
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\F\obj\Release\net10.0\F.csproj.CoreCompileInputs.cache

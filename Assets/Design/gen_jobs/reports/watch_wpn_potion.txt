@@ -1,0 +1,6 @@
+[2026-12-01T21:31:01+08:00] pending: C:\Users\user\AppData\Local\Temp\image_generation-job-zv4an2dq\worker.log (checking again in 15 seconds)
+[2026-12-01T21:31:16+08:00] pending: C:\Users\user\AppData\Local\Temp\image_generation-job-zv4an2dq\worker.log (checking again in 15 seconds)
+[2026-12-01T21:31:32+08:00] pending: C:\Users\user\AppData\Local\Temp\image_generation-job-zv4an2dq\worker.log (checking again in 15 seconds)
+[2026-12-01T21:31:47+08:00] pending: C:\Users\user\AppData\Local\Temp\image_generation-job-zv4an2dq\worker.log (checking again in 15 seconds)
+[2026-12-01T21:32:02+08:00] pending: C:\Users\user\AppData\Local\Temp\image_generation-job-zv4an2dq\worker.log (checking again in 15 seconds)
+done: D:\UnityGames\WarOfTheArmsDealers\Assets\Design\gen_jobs\gen\wpn_potion.png

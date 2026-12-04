@@ -1,0 +1,45 @@
+# ===== Unity 產生，絕對不要進 git =====
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.utmp/
+/.vs/
+/.vsconfig
+
+# ===== Unity 自動重生成的專案檔 =====
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ===== 建置成品（改掛 Releases）=====
+*.apk
+*.aab
+*.unitypackage
+
+# ===== 暫存 / 崩潰 / 備份 =====
+sysinfo.txt
+crashlytics-build.properties
+*.stackdump
+*.bak
+
+# ===== 我自己的工具輸出（原始碼留、輸出丟）=====
+/_buildcheck/bin/
+/_buildcheck/obj/
+/_buildcheck/*.log
+/_buildcheck/shots/

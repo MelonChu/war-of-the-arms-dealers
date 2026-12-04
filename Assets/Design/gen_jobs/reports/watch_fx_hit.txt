@@ -1,0 +1,3 @@
+[2026-12-01T21:31:01+08:00] pending: C:\Users\user\AppData\Local\Temp\image_generation-job-mwb8smid\worker.log (checking again in 15 seconds)
+[2026-12-01T21:31:16+08:00] pending: C:\Users\user\AppData\Local\Temp\image_generation-job-mwb8smid\worker.log (checking again in 15 seconds)
+done: D:\UnityGames\WarOfTheArmsDealers\Assets\Design\gen_jobs\gen\fx_hit.png

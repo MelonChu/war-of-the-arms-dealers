@@ -1,0 +1,14 @@
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\SMOKE\bin\Release\net10.0\Run_SMOKE.exe
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\SMOKE\bin\Release\net10.0\Run_SMOKE.deps.json
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\SMOKE\bin\Release\net10.0\Run_SMOKE.runtimeconfig.json
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\SMOKE\bin\Release\net10.0\Run_SMOKE.dll
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\SMOKE\bin\Release\net10.0\Run_SMOKE.pdb
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\SMOKE\obj\Release\net10.0\SMOKE.GeneratedMSBuildEditorConfig.editorconfig
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\SMOKE\obj\Release\net10.0\SMOKE.AssemblyInfoInputs.cache
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\SMOKE\obj\Release\net10.0\SMOKE.AssemblyInfo.cs
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\SMOKE\obj\Release\net10.0\SMOKE.csproj.CoreCompileInputs.cache
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\SMOKE\obj\Release\net10.0\Run_SMOKE.dll
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\SMOKE\obj\Release\net10.0\refint\Run_SMOKE.dll
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\SMOKE\obj\Release\net10.0\Run_SMOKE.pdb
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\SMOKE\obj\Release\net10.0\SMOKE.genruntimeconfig.cache
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\SMOKE\obj\Release\net10.0\ref\Run_SMOKE.dll

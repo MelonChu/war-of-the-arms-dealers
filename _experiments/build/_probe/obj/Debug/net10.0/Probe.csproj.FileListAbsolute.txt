@@ -1,0 +1,11 @@
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\_probe\bin\Debug\net10.0\Probe.deps.json
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\_probe\bin\Debug\net10.0\Probe.dll
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\_probe\bin\Debug\net10.0\Probe.pdb
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\_probe\obj\Debug\net10.0\Probe.GeneratedMSBuildEditorConfig.editorconfig
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\_probe\obj\Debug\net10.0\Probe.AssemblyInfoInputs.cache
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\_probe\obj\Debug\net10.0\Probe.AssemblyInfo.cs
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\_probe\obj\Debug\net10.0\Probe.csproj.CoreCompileInputs.cache
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\_probe\obj\Debug\net10.0\Probe.dll
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\_probe\obj\Debug\net10.0\refint\Probe.dll
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\_probe\obj\Debug\net10.0\Probe.pdb
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\_probe\obj\Debug\net10.0\ref\Probe.dll

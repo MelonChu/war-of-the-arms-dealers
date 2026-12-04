@@ -1,0 +1,4 @@
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\F_REPAIRED\obj\Release\net10.0\F_REPAIRED.GeneratedMSBuildEditorConfig.editorconfig
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\F_REPAIRED\obj\Release\net10.0\F_REPAIRED.AssemblyInfoInputs.cache
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\F_REPAIRED\obj\Release\net10.0\F_REPAIRED.AssemblyInfo.cs
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\F_REPAIRED\obj\Release\net10.0\F_REPAIRED.csproj.CoreCompileInputs.cache

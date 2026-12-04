@@ -1,0 +1,8 @@
+﻿LABEL=F
+COMPILE=FAILED exit=1
+ERROR_COUNT=3
+
+--- errors ---
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\F\F.cs(651,2): error CS1513: } expected [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\F\F.csproj]
+D:\UnityGames\WarOfTheArmsDealers\_experiments\build\F\F.cs(651,2): error CS1513: } expected [D:\UnityGames\WarOfTheArmsDealers\_experiments\build\F\F.csproj]
+    1 Error(s)
